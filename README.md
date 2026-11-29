@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DeveloperPortfolio — Beginner Developer Ecosystem Capstone
 
 A public portfolio repository demonstrating semester skills across **Linux/Unix CLI**, **Bash Shell Scripting**, **Git & REST API Integration**, **Markdown Documentation**, and **Career Readiness**.
@@ -45,3 +46,7 @@ python3 API/fetch_github_api.py <your-github-username>
 - **Name:** Pranshu *(update with your full name)*
 - **GitHub:** `https://github.com/<your-github-username>`
 - **LinkedIn:** `https://www.linkedin.com/in/<your-linkedin-handle>`
+=======
+# developer-portfolio
+>>>>>>> 193717c2b09cda2989870849f70414b6bff6a9f4
+# DeveloperPortfolio
